@@ -1,0 +1,11 @@
+{
+  "name": "Chat-KH",
+  "short_name": "Chat-KH",
+  "description": "تواصل مع أصدقائك عبر Chat-KH",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080d19",
+  "theme_color": "#080d19",
+  "lang": "ar",
+  "dir": "rtl"
+}
